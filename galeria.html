@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Galeria de Fotos 💖</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>📸 Nossa Galeria</h1>
+
+  <div class="galeria" id="galeria">
+    <img src="fotos/foto1.jpeg" alt="Foto 1">
+    <img src="fotos/foto2.jpeg" alt="Foto 2">
+    <img src="fotos/foto3.jpeg" alt="Foto 3">
+    <img src="fotos/foto4.jpeg" alt="Foto 4">
+    <img src="fotos/foto5.jpeg" alt="Foto 5">
+    <img src="fotos/foto6.jpeg" alt="Foto 6">
+    <img src="fotos/foto7.jpeg" alt="Foto 7">
+    <img src="fotos/foto8.jpeg" alt="Foto 8">
+  </div>
+
+  <!-- Botão de voltar -->
+  <button onclick="window.location.href='index.html'">⬅ Voltar</button>
+
+  <!-- Player de música -->
+  <button id="playBtn">Ouvir música 🎵</button>
+  <audio id="musica" loop>
+    <source src="musica.mp3" type="audio/mpeg">
+    Seu navegador não suporta áudio 😢
+  </audio>
+
+  <script src="galeria.js"></script>
+  <script>
+    const playBtn = document.getElementById('playBtn');
+    const musica = document.getElementById('musica');
+
+    playBtn.addEventListener('click', () => {
+      musica.play();
+      playBtn.style.display = 'none'; // esconde o botão após clicar
+    });
+  </script>
+</body>
+</html>
+

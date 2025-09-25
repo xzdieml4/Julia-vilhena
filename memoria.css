@@ -1,0 +1,77 @@
+body {
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(135deg, #fce4ec, #e0f7fa);
+  font-family: 'Arial', sans-serif;
+  text-align: center;
+  color: #444;
+}
+
+h1 { color: #d6336c; font-size: 2.5em; margin-top: 20px; }
+p.texto { font-size: 1.2em; margin: 10px auto; max-width: 600px; }
+
+.jogo-memoria {
+  display: grid;
+  grid-template-columns: repeat(4, 100px);
+  grid-gap: 15px;
+  justify-content: center;
+  margin: 20px auto;
+}
+
+.carta {
+  width: 100px;
+  height: 100px;
+  border-radius: 10px;
+  background-color: #fff;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  cursor: pointer;
+  position: relative;
+  transform-style: preserve-3d;
+  transition: transform 0.5s;
+}
+
+.carta.flipped {
+  transform: rotateY(180deg);
+}
+
+.carta .front,
+.carta .back {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  border-radius: 10px;
+  backface-visibility: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.carta .front {
+  background-color: #fff;
+}
+
+.carta .back {
+  transform: rotateY(180deg);
+}
+
+.carta img {
+  width: 90%;
+  height: 90%;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+button {
+  padding: 10px 20px;
+  font-size: 1.2em;
+  border-radius: 25px;
+  cursor: pointer;
+  background-color: #d6336c;
+  color: white;
+  margin: 10px;
+  border: none;
+}
+button:hover {
+  background-color: #e63950;
+  transform: scale(1.05);
+}
